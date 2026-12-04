@@ -1,0 +1,17 @@
+{
+  "campeonatoId": "demolidor-renascido",
+  "rodada": 6,
+  "circuitoId": "shanghai",
+  "formatoFimDeSemana": "normal",
+  "status": "agendada",
+  "sessoes": [
+    {
+      "tipo": "classificacao",
+      "dataHora": "2027-02-25T00:30:00Z"
+    },
+    {
+      "tipo": "corrida",
+      "dataHora": "2027-02-25T01:15:00Z"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "titulo": "Demolidor: Renascido",
+  "jogo": "F1 25",
+  "temporada": 2027,
+  "status": "agendado",
+  "descricao": "A continuação do Demolidor — e, como o herói cego da Netflix, agora é pilotar sem enxergar a linha. Campeonato de F1 25 com regulamento realista reduzido, carros desiguais divididos nas categorias C, B e A e uma regra nova: linha de corrida (traçado) desligada. 10 etapas em pistas de traçado simples e fácil de decorar — quem confia nos próprios sentidos?",
+  "regulamentoTexto": "Regulamento realista reduzido, com carros do F1 25 que NÃO são iguais, divididos em três categorias. Categoria C (fim do grid): Alpine, Kick Sauber e Haas — falta de pressão aerodinâmica, subesterço e resposta lenta. Categoria B (meio do grid): Aston Martin, Williams e Racing Bulls — carros honestos, que brigam por pontos se o setup for bem acertado. Categoria A (topo do grid): Ferrari, Mercedes, Red Bull Racing e McLaren — carros de ponta. REGRA NOVA — SEM TRAÇADO: a linha de corrida (assistência de traçado) deve estar DESLIGADA em todas as sessões, inclusive na classificação; não é permitido usar a opção 'somente curvas' nem 'linha completa'. Pontos de frenagem e tangências devem ser decorados — por isso o calendário usa pistas de traçado simples. Calendário de 10 etapas: Red Bull Ring, Monza, Bahrain, Albert Park, Montreal, Xangai, Cidade do México, Las Vegas, Yas Marina e Interlagos. Formato de fim de semana: sem treino livre, apenas classificação de 20 minutos + corrida. Distância de corrida: 25% da distância original de cada Grande Prêmio. Corridas às quartas-feiras, com classificação às 21h30 e corrida às 22h15 (horário de Brasília); sem etapa na semana do Carnaval. Assistências: direção e freio assistidos desligados; linha de corrida desligada; freio ABS permitido; controle de tração completo permitido; assistência de boxes, DRS e ERS ativadas. Danos e penalidades de simulador ativados. Regras detalhadas de conduta serão publicadas no Discord da comunidade antes da primeira etapa.",
+  "sistemaPontuacao": [
+    {
+      "posicao": 1,
+      "pontos": 25
+    },
+    {
+      "posicao": 2,
+      "pontos": 18
+    },
+    {
+      "posicao": 3,
+      "pontos": 15
+    },
+    {
+      "posicao": 4,
+      "pontos": 12
+    },
+    {
+      "posicao": 5,
+      "pontos": 10
+    },
+    {
+      "posicao": 6,
+      "pontos": 8
+    },
+    {
+      "posicao": 7,
+      "pontos": 6
+    },
+    {
+      "posicao": 8,
+      "pontos": 4
+    },
+    {
+      "posicao": 9,
+      "pontos": 2
+    },
+    {
+      "posicao": 10,
+      "pontos": 1
+    }
+  ],
+  "pontosVoltaMaisRapida": 1,
+  "equipes": [
+    {
+      "nome": "McLaren",
+      "categoria": "A"
+    },
+    {
+      "nome": "Red Bull",
+      "categoria": "A"
+    },
+    {
+      "nome": "Mercedes-AMG Petronas",
+      "categoria": "A"
+    },
+    {
+      "nome": "Scuderia Ferrari HP",
+      "categoria": "A"
+    },
+    {
+      "nome": "Visa Cash App Racing Bulls",
+      "categoria": "B"
+    },
+    {
+      "nome": "Williams",
+      "categoria": "B"
+    },
+    {
+      "nome": "Aston Martin",
+      "categoria": "B"
+    },
+    {
+      "nome": "Haas",
+      "categoria": "C"
+    },
+    {
+      "nome": "KICK Sauber",
+      "categoria": "C"
+    },
+    {
+      "nome": "Alpine",
+      "categoria": "C"
+    }
+  ],
+  "pilotos": [
+    {
+      "nome": "Paulo Henrique",
+      "equipe": "Alpine"
+    },
+    {
+      "nome": "Gustavo Dalla",
+      "equipe": "Haas"
+    },
+    {
+      "nome": "Julio Cesar",
+      "equipe": "Haas"
+    },
+    {
+      "nome": "Matheus Costa",
+      "equipe": "Visa Cash App Racing Bulls"
+    },
+    {
+      "nome": "Renan Lima",
+      "equipe": "Visa Cash App Racing Bulls"
+    },
+    {
+      "nome": "Breno Bastos",
+      "equipe": "Red Bull"
+    },
+    {
+      "nome": "Victor Correia",
+      "equipe": "McLaren"
+    },
+    {
+      "nome": "Leonardo Araujo",
+      "equipe": "McLaren"
+    },
+    {
+      "nome": "Leonardo Fujimura",
+      "equipe": "Red Bull"
+    },
+    {
+      "nome": "Lucas Alvarez",
+      "equipe": "Red Bull"
+    },
+    {
+      "nome": "Tiago Sinatra",
+      "equipe": "Mercedes-AMG Petronas"
+    },
+    {
+      "nome": "Iury Crespo",
+      "equipe": "Williams"
+    },
+    {
+      "nome": "Alysson Litz",
+      "equipe": "Williams"
+    },
+    {
+      "nome": "Nathan Barros",
+      "equipe": "Scuderia Ferrari HP"
+    }
+  ],
+  "dataInicio": "2027-01-14T00:00:00Z",
+  "dataFim": "2027-03-25T02:15:00Z"
+}

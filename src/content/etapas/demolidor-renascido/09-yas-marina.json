@@ -1,0 +1,17 @@
+{
+  "campeonatoId": "demolidor-renascido",
+  "rodada": 9,
+  "circuitoId": "yas-marina",
+  "formatoFimDeSemana": "normal",
+  "status": "agendada",
+  "sessoes": [
+    {
+      "tipo": "classificacao",
+      "dataHora": "2027-03-18T00:30:00Z"
+    },
+    {
+      "tipo": "corrida",
+      "dataHora": "2027-03-18T01:15:00Z"
+    }
+  ]
+}
